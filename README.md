@@ -260,6 +260,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0733-flood-fill](https://github.com/AdnanCodist/leetCodeWork/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/AdnanCodist/leetCodeWork/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdnanCodist/leetCodeWork/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/AdnanCodist/leetCodeWork/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdnanCodist/leetCodeWork/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Bracket Sequences
@@ -277,6 +278,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/AdnanCodist/leetCodeWork/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AdnanCodist/leetCodeWork/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/AdnanCodist/leetCodeWork/tree/main/0733-flood-fill/) | Easy |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdnanCodist/leetCodeWork/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/AdnanCodist/leetCodeWork/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AdnanCodist/leetCodeWork/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Union-Find
@@ -291,6 +293,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/AdnanCodist/leetCodeWork/tree/main/0547-number-of-provinces/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdnanCodist/leetCodeWork/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/AdnanCodist/leetCodeWork/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -343,4 +346,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AdnanCodist/leetCodeWork/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdnanCodist/leetCodeWork/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdnanCodist/leetCodeWork/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
