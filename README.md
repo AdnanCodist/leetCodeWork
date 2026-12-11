@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/AdnanCodist/leetCodeWork/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/AdnanCodist/leetCodeWork/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0091-decode-ways](https://github.com/AdnanCodist/leetCodeWork/tree/main/0091-decode-ways/) | Medium |
+| [0344-reverse-string](https://github.com/AdnanCodist/leetCodeWork/tree/main/0344-reverse-string/) | Easy |
 | [0639-decode-ways-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0639-decode-ways-ii/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1106-parsing-a-boolean-expression](https://github.com/AdnanCodist/leetCodeWork/tree/main/1106-parsing-a-boolean-expression/) | Hard |
@@ -135,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdnanCodist/leetCodeWork/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/AdnanCodist/leetCodeWork/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/AdnanCodist/leetCodeWork/tree/main/0344-reverse-string/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AdnanCodist/leetCodeWork/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AdnanCodist/leetCodeWork/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
