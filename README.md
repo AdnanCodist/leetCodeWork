@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/AdnanCodist/leetCodeWork/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/AdnanCodist/leetCodeWork/tree/main/0039-combination-sum/) | Medium |
 | [0057-insert-interval](https://github.com/AdnanCodist/leetCodeWork/tree/main/0057-insert-interval/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0063-unique-paths-ii/) | Medium |
@@ -159,6 +160,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/AdnanCodist/leetCodeWork/tree/main/0036-valid-sudoku/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0063-unique-paths-ii/) | Medium |
 | [0130-surrounded-regions](https://github.com/AdnanCodist/leetCodeWork/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/AdnanCodist/leetCodeWork/tree/main/0200-number-of-islands/) | Medium |
@@ -223,6 +225,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/AdnanCodist/leetCodeWork/tree/main/0036-valid-sudoku/) | Medium |
 | [0740-delete-and-earn](https://github.com/AdnanCodist/leetCodeWork/tree/main/0740-delete-and-earn/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/AdnanCodist/leetCodeWork/tree/main/1357-apply-discount-every-n-orders/) | Medium |
