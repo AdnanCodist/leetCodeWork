@@ -85,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/AdnanCodist/leetCodeWork/tree/main/0039-combination-sum/) | Medium |
 | [0057-insert-interval](https://github.com/AdnanCodist/leetCodeWork/tree/main/0057-insert-interval/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0063-unique-paths-ii/) | Medium |
+| [0066-plus-one](https://github.com/AdnanCodist/leetCodeWork/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/AdnanCodist/leetCodeWork/tree/main/0078-subsets/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
@@ -177,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/AdnanCodist/leetCodeWork/tree/main/0062-unique-paths/) | Medium |
+| [0066-plus-one](https://github.com/AdnanCodist/leetCodeWork/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/AdnanCodist/leetCodeWork/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/AdnanCodist/leetCodeWork/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/AdnanCodist/leetCodeWork/tree/main/1137-n-th-tribonacci-number/) | Easy |
