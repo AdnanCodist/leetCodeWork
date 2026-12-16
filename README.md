@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/AdnanCodist/leetCodeWork/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/AdnanCodist/leetCodeWork/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/AdnanCodist/leetCodeWork/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0049-group-anagrams](https://github.com/AdnanCodist/leetCodeWork/tree/main/0049-group-anagrams/) | Medium |
 | [0091-decode-ways](https://github.com/AdnanCodist/leetCodeWork/tree/main/0091-decode-ways/) | Medium |
 | [0344-reverse-string](https://github.com/AdnanCodist/leetCodeWork/tree/main/0344-reverse-string/) | Easy |
 | [0639-decode-ways-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0639-decode-ways-ii/) | Hard |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/AdnanCodist/leetCodeWork/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/AdnanCodist/leetCodeWork/tree/main/0039-combination-sum/) | Medium |
+| [0049-group-anagrams](https://github.com/AdnanCodist/leetCodeWork/tree/main/0049-group-anagrams/) | Medium |
 | [0057-insert-interval](https://github.com/AdnanCodist/leetCodeWork/tree/main/0057-insert-interval/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/0063-unique-paths-ii/) | Medium |
 | [0066-plus-one](https://github.com/AdnanCodist/leetCodeWork/tree/main/0066-plus-one/) | Easy |
@@ -196,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/AdnanCodist/leetCodeWork/tree/main/0049-group-anagrams/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/AdnanCodist/leetCodeWork/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/AdnanCodist/leetCodeWork/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
@@ -230,6 +233,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/AdnanCodist/leetCodeWork/tree/main/0036-valid-sudoku/) | Medium |
+| [0049-group-anagrams](https://github.com/AdnanCodist/leetCodeWork/tree/main/0049-group-anagrams/) | Medium |
 | [0740-delete-and-earn](https://github.com/AdnanCodist/leetCodeWork/tree/main/0740-delete-and-earn/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/AdnanCodist/leetCodeWork/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/AdnanCodist/leetCodeWork/tree/main/1357-apply-discount-every-n-orders/) | Medium |
