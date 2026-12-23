@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/AdnanCodist/leetCodeWork/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+| [0231-power-of-two](https://github.com/AdnanCodist/leetCodeWork/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/AdnanCodist/leetCodeWork/tree/main/0509-fibonacci-number/) | Easy |
 | [1106-parsing-a-boolean-expression](https://github.com/AdnanCodist/leetCodeWork/tree/main/1106-parsing-a-boolean-expression/) | Hard |
 ## Array
@@ -187,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/AdnanCodist/leetCodeWork/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/AdnanCodist/leetCodeWork/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/AdnanCodist/leetCodeWork/tree/main/0070-climbing-stairs/) | Easy |
+| [0231-power-of-two](https://github.com/AdnanCodist/leetCodeWork/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/AdnanCodist/leetCodeWork/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/AdnanCodist/leetCodeWork/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/AdnanCodist/leetCodeWork/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -283,6 +285,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/AdnanCodist/leetCodeWork/tree/main/0078-subsets/) | Medium |
+| [0231-power-of-two](https://github.com/AdnanCodist/leetCodeWork/tree/main/0231-power-of-two/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdnanCodist/leetCodeWork/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
