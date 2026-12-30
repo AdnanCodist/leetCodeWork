@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1106-parsing-a-boolean-expression](https://github.com/AdnanCodist/leetCodeWork/tree/main/1106-parsing-a-boolean-expression/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/AdnanCodist/leetCodeWork/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AdnanCodist/leetCodeWork/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AdnanCodist/leetCodeWork/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AdnanCodist/leetCodeWork/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -123,6 +124,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AdnanCodist/leetCodeWork/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/AdnanCodist/leetCodeWork/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/AdnanCodist/leetCodeWork/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AdnanCodist/leetCodeWork/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2460-apply-operations-to-an-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/2460-apply-operations-to-an-array/) | Easy |
@@ -253,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1357-apply-discount-every-n-orders](https://github.com/AdnanCodist/leetCodeWork/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AdnanCodist/leetCodeWork/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AdnanCodist/leetCodeWork/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2405-optimal-partition-of-string](https://github.com/AdnanCodist/leetCodeWork/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AdnanCodist/leetCodeWork/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AdnanCodist/leetCodeWork/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -351,6 +354,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/AdnanCodist/leetCodeWork/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdnanCodist/leetCodeWork/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
